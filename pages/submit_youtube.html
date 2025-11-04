@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Submit YouTube Video • ISLAMMEDIAHUB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand"><span class="brand-icon">🎙️</span>PodcastHub</div>
+        <nav class="nav">
+          <div class="nav-links">
+            <a class="nav-link" href="../index.html">Home</a>
+            <a class="nav-link" href="./library.html">Library</a>
+            <a class="nav-link" href="./record.html">Recording Studio</a>
+            <a class="nav-link" href="./upload.html">Upload</a>
+            <a class="nav-link" href="./audio.html">Audio</a>
+            <a class="nav-link" href="./video.html">Video</a>
+            <a class="nav-link" href="./podcast.html">Podcast</a>
+            <a class="nav-link" href="./login.html">Login</a>
+          </div>
+        </nav>
+        <button class="menu-btn">MENU</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <div class="hero">
+          <div class="hero-icon">🎥</div>
+          <div>
+            <h1 class="card-title" style="margin:0">Submit YouTube Video</h1>
+            <p class="card-subtitle" style="margin:0">Create a Video Podcast post from a YouTube URL</p>
+          </div>
+        </div>
+
+        <div id="auth-warning" class="status-banner hidden">Please sign up to submit videos.</div>
+
+        <form id="yt-form" class="station-form">
+          <input type="url" id="ytUrl" placeholder="YouTube URL *" required />
+          <input type="text" id="overrideTitle" placeholder="Override Title (Optional)" />
+          <input type="text" id="submitterName" placeholder="Your Name *" required />
+          <input type="text" id="series" placeholder="Series Name (Optional)" />
+          <select id="topic" required>
+            <option value="">Select Topic *</option>
+            <option value="Quran & Tafsir">Quran & Tafsir</option>
+            <option value="Hadith & Sunnah">Hadith & Sunnah</option>
+            <option value="Fiqh & Rulings">Fiqh & Rulings</option>
+            <option value="Nasheed">Nasheed</option>
+            <option value="Talks">Talks</option>
+            <option value="General">General</option>
+          </select>
+          <input type="date" id="date" />
+          <select id="speaker" required>
+            <option value="">Select Speaker/Reciter *</option>
+          </select>
+          <div class="controls" style="margin-top:8px;">
+            <button class="btn" id="submitYt">Submit</button>
+          </div>
+        </form>
+
+        <div id="preview" class="stream-card" style="display:none;">
+          <div class="stream-title">Preview</div>
+          <div id="previewArea" style="min-height:160px; display:flex; align-items:center; justify-content:center; color:#9aa7b4;">No video yet</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <p class="copyright">© <span id="year"></span> ISLAMMEDIAHUB</p>
+    </footer>
+    <script src="../js/nav.js"></script>
+    <script src="../js/store.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/youtube_submit.js"></script>
+  </body>
+  </html>

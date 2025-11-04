@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Login • ISLAMMEDIAHUB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand"><span class="brand-icon">🎙️</span>PodcastHub</div>
+        <nav class="nav">
+          <div class="nav-links">
+            <a class="nav-link" href="../index.html">Home</a>
+            <a class="nav-link" href="./library.html">Library</a>
+            <a class="nav-link" href="./record.html">Recording Studio</a>
+            <a class="nav-link" href="./upload.html">Upload</a>
+            <a class="nav-link" href="./audio.html">Audio</a>
+            <a class="nav-link" href="./video.html">Video</a>
+            <a class="nav-link" href="./speakers.html">Speakers</a>
+            <a class="nav-link" href="./podcast.html">Podcast</a>
+            <a class="nav-link active" href="./login.html">Login</a>
+            <a class="nav-link" href="./external_streams.html">External Streams</a>
+          </div>
+          <div class="overlay-menu">
+            <div class="menu-tabs">
+              <button class="menu-tab-btn active" data-tab="browse">Browse</button>
+              <button class="menu-tab-btn" data-tab="create">Create</button>
+              <button class="menu-tab-btn" data-tab="more">More</button>
+            </div>
+            <div class="menu-panels">
+              <div class="menu-panel active" data-tab="browse">
+                <a class="nav-link" href="../index.html">Home</a>
+                <a class="nav-link" href="./library.html">Library</a>
+                <a class="nav-link" href="./audio.html">Audio</a>
+                <a class="nav-link" href="./video.html">Video</a>
+                <a class="nav-link" href="./speakers.html">Speakers</a>
+                <a class="nav-link" href="./podcast.html">Podcast</a>
+              </div>
+              <div class="menu-panel" data-tab="create">
+                <a class="nav-link" href="./record.html">Recording Studio</a>
+                <a class="nav-link" href="./upload.html">Upload</a>
+              </div>
+              <div class="menu-panel" data-tab="more">
+                <a class="nav-link" href="./external_streams.html">External Streams</a>
+                <a class="nav-link active" href="./login.html">Login</a>
+              </div>
+            </div>
+          </div>
+        </nav>
+        <button class="menu-btn">MENU</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <h1 class="card-title">Sign Up or Login</h1>
+        <p class="card-subtitle">All content is public. Sign up is required to upload or record.</p>
+
+        <div class="page-header" style="margin-top:8px;">
+          <div class="page-actions" style="gap:8px;">
+            <a class="btn btn-secondary" href="./record.html">Go to Recording Studio</a>
+            <a class="btn" href="./upload.html">Go to Upload</a>
+          </div>
+        </div>
+
+        <div class="stream-card">
+          <div class="stream-title">Sign Up</div>
+          <form id="signup-form" class="station-form">
+            <input type="text" id="su-displayName" placeholder="Your name" required />
+            <input type="text" id="su-email" placeholder="Email address" required />
+            <button class="btn" type="submit">Create Account</button>
+          </form>
+          <p class="notice">Signing up stores your name and email locally so you can publish recordings and uploads.</p>
+        </div>
+
+        <div class="stream-card">
+          <div class="stream-title">Login</div>
+          <form id="login-form" class="station-form">
+            <input type="text" id="displayName" placeholder="Your name" required />
+            <input type="text" id="email" placeholder="Email address" required />
+            <button class="btn" type="submit">Login</button>
+          </form>
+          <p class="notice">Already signed up? Login to continue. You can use the same details.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <p class="copyright">© <span id="year"></span> ISLAMMEDIAHUB</p>
+    </footer>
+    <script src="../js/nav.js"></script>
+    <script src="../js/store.js"></script>
+    <script src="../js/auth.js"></script>
+  </body>
+  </html>

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ISLAMMEDIAHUB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand"><span class="brand-icon">🎙️</span>PodcastHub</div>
+        <nav class="nav">
+          <div class="nav-links">
+            <a class="nav-link active" href="./index.html">Home</a>
+            <a class="nav-link" href="./pages/library.html">Library</a>
+            <a class="nav-link" href="./pages/record.html">Recording Studio</a>
+            <a class="nav-link" href="./pages/upload.html">Upload</a>
+            <a class="nav-link" href="./pages/audio.html">Audio</a>
+            <a class="nav-link" href="./pages/video.html">Video</a>
+            <a class="nav-link" href="./pages/speakers.html">Speakers</a>
+            <a class="nav-link" href="./pages/podcast.html">Podcast</a>
+            <a class="nav-link" href="./pages/login.html">Login</a>
+            <a class="nav-link" href="./pages/external_streams.html">External Streams</a>
+          </div>
+          <div class="overlay-menu">
+            <div class="menu-tabs">
+              <button class="menu-tab-btn active" data-tab="browse">Browse</button>
+              <button class="menu-tab-btn" data-tab="create">Create</button>
+              <button class="menu-tab-btn" data-tab="more">More</button>
+            </div>
+            <div class="menu-panels">
+              <div class="menu-panel active" data-tab="browse">
+                <a class="nav-link active" href="./index.html">Home</a>
+                <a class="nav-link" href="./pages/library.html">Library</a>
+                <a class="nav-link" href="./pages/audio.html">Audio</a>
+                <a class="nav-link" href="./pages/video.html">Video</a>
+                <a class="nav-link" href="./pages/speakers.html">Speakers</a>
+                <a class="nav-link" href="./pages/podcast.html">Podcast</a>
+              </div>
+              <div class="menu-panel" data-tab="create">
+                <a class="nav-link" href="./pages/record.html">Recording Studio</a>
+                <a class="nav-link" href="./pages/upload.html">Upload</a>
+                <a class="nav-link" href="./pages/submit_youtube.html">Submit YouTube Video</a>
+              </div>
+              <div class="menu-panel" data-tab="more">
+                <a class="nav-link" href="./pages/external_streams.html">External Streams</a>
+                <a class="nav-link" href="./pages/login.html">Login</a>
+              </div>
+            </div>
+          </div>
+        </nav>
+        <button class="menu-btn">MENU</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="top-player">
+        <div class="top-player-inner">
+          <div class="top-player-title">IslamMediaHub Radio</div>
+          <div id="top-station" class="top-player-station">IslamMediaHub Radio</div>
+          <div class="player-controls">
+            <button class="btn player-btn" id="topPlay">Play</button>
+            <button class="btn btn-secondary player-btn" id="topStop">Stop</button>
+          </div>
+          <div class="audio-waves" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <audio id="topAudio" preload="none"></audio>
+        </div>
+      </section>
+      <section class="card home-tabs">
+        <div class="home-tab-buttons">
+          <button class="home-tab-btn active" data-tab="features">Features</button>
+          <button class="home-tab-btn" data-tab="requests">Requests</button>
+        </div>
+        <div class="home-panels">
+          <div class="home-panel active" data-tab="features">
+            <div class="feature">
+              <div class="feature-title">Everything you need to stream and listen</div>
+              <p class="feature-text">Explore the platform features, station management, and host studio.</p>
+              <div class="empty-actions" style="justify-content:flex-start;">
+                <a class="btn" href="./pages/features.html">Open Features</a>
+              </div>
+            </div>
+          </div>
+          <div class="home-panel" data-tab="requests">
+            <div class="page-header" style="margin-bottom:10px;">
+              <h2 class="card-title" style="margin:0; font-size:22px;">Top Voted</h2>
+            </div>
+            <div id="topVoted" class="streams"></div>
+            <div class="empty-actions" style="margin-top:10px;">
+              <a class="btn" href="./pages/requests.html">Open Requests Page</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="card">
+        <div class="hero">
+          <div class="hero-icon">🎧</div>
+          <div>
+            <h1 class="card-title" style="margin:0">Your Podcast Studio</h1>
+            <p class="card-subtitle" style="margin:0">Record, publish, and share your podcast episodes with the world</p>
+          </div>
+        </div>
+        <div class="empty-actions" style="margin-top:8px; justify-content:flex-start; gap:8px;">
+          <a class="btn btn-secondary" href="./pages/record.html">Submit Your Recording</a>
+          <a class="btn" href="./pages/submit_youtube.html">Submit YouTube Video</a>
+          <a class="btn" href="./pages/library.html">Browse Episodes</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h1 class="card-title">Latest Podcast Uploads</h1>
+        <p class="card-subtitle">Newest recordings and uploads appear here for everyone.</p>
+        <div id="latest" class="streams"></div>
+      </section>
+
+      
+    </main>
+
+    <footer class="site-footer container">
+      <p class="copyright">© <span id="year"></span> ISLAMMEDIAHUB</p>
+    </footer>
+    <script src="js/nav.js"></script>
+    <script src="js/db.js"></script>
+    <script src="js/store.js"></script>
+    <script src="js/requests.js?v=2"></script>
+    <script src="js/main.js"></script>
+  </body>
+  </html>
+

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Podcast • ISLAMMEDIAHUB</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand"><span class="brand-icon">🎙️</span>PodcastHub</div>
+        <nav class="nav">
+          <div class="nav-links">
+            <a class="nav-link" href="../index.html">Home</a>
+            <a class="nav-link" href="./library.html">Library</a>
+            <a class="nav-link" href="./record.html">Recording Studio</a>
+            <a class="nav-link" href="./upload.html">Upload</a>
+            <a class="nav-link" href="./audio.html">Audio</a>
+            <a class="nav-link" href="./video.html">Video</a>
+            <a class="nav-link active" href="./podcast.html">Podcast</a>
+            <a class="nav-link" href="./login.html">Login</a>
+          </div>
+          <div class="overlay-menu">
+            <div class="menu-tabs">
+              <button class="menu-tab-btn active" data-tab="browse">Browse</button>
+              <button class="menu-tab-btn" data-tab="create">Create</button>
+              <button class="menu-tab-btn" data-tab="more">More</button>
+            </div>
+            <div class="menu-panels">
+              <div class="menu-panel active" data-tab="browse">
+                <a class="nav-link" href="../index.html">Home</a>
+                <a class="nav-link" href="./library.html">Library</a>
+                <a class="nav-link" href="./audio.html">Audio</a>
+                <a class="nav-link" href="./video.html">Video</a>
+                <a class="nav-link active" href="./podcast.html">Podcast</a>
+              </div>
+              <div class="menu-panel" data-tab="create">
+                <a class="nav-link" href="./record.html">Recording Studio</a>
+                <a class="nav-link" href="./upload.html">Upload</a>
+              </div>
+              <div class="menu-panel" data-tab="more">
+                <a class="nav-link" href="./login.html">Login</a>
+              </div>
+            </div>
+          </div>
+        </nav>
+        <button class="menu-btn">MENU</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="card">
+        <div class="hero">
+          <div class="hero-icon">🎧</div>
+          <div>
+            <h1 class="card-title" style="margin:0">Podcast Library</h1>
+            <p class="card-subtitle" style="margin:0">Browse and listen to Islamic podcasts</p>
+          </div>
+        </div>
+
+        <div class="controls" style="margin-bottom:10px;">
+          <input type="search" id="search" placeholder="Search episodes, hosts, topics..." />
+          <select id="filterTopic">
+            <option value="">All Topics</option>
+            <option value="Quran & Tafsir">Quran & Tafsir</option>
+            <option value="Hadith & Sunnah">Hadith & Sunnah</option>
+            <option value="Fiqh & Rulings">Fiqh & Rulings</option>
+            <option value="Nasheed">Nasheed</option>
+            <option value="Talks">Talks</option>
+            <option value="General">General</option>
+          </select>
+        </div>
+
+        <div id="library" class="streams"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer container">
+      <p class="copyright">© <span id="year"></span> ISLAMMEDIAHUB</p>
+    </footer>
+
+    <script src="../js/nav.js"></script>
+    <script>window.MEDIA_FILTER_TYPE = undefined;</script>
+    <script src="../js/db.js"></script>
+    <script src="../js/store.js"></script>
+    <script src="../js/library.js"></script>
+  </body>
+  </html>
